@@ -1,6 +1,6 @@
 Summary:	Qt-based directory statistics
 Name:		qdirstat
-Version:	1.9
+Version:	2.0
 Release:	1
 License:	GPLv2
 URL:		https://github.com/shundhammer/qdirstat
