@@ -7,13 +7,14 @@ URL:		https://github.com/shundhammer/qdirstat
 Source0:	%{url}/archive/%{version}/%{name}-%{version}.tar.gz
 Source1:	%{name}.appdata.xml
 BuildRequires: make
-BuildRequires:	qmake-qt6
-BuildRequires:	pkgconfig(Qt6Core)
-BuildRequires:	pkgconfig(Qt6Gui)
-BuildRequires:	pkgconfig(Qt6Widgets)
+BuildRequires: qmake-qt6
+BuildRequires: pkgconfig(Qt6Core)
+BuildRequires: pkgconfig(Qt6core5compat)
+BuildRequires: pkgconfig(Qt6Gui)
+BuildRequires: pkgconfig(Qt6Widgets)
 BuildRequires: pkgconfig(zlib)
-BuildRequires:	appstream-util
-BuildRequires:	desktop-file-utils
+BuildRequires: appstream-util
+BuildRequires: desktop-file-utils
 Requires:	hicolor-icon-theme
 
 %description
