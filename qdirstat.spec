@@ -9,7 +9,7 @@ Source1:	%{name}.appdata.xml
 BuildRequires: make
 BuildRequires: qmake-qt6
 BuildRequires: pkgconfig(Qt6Core)
-BuildRequires: pkgconfig(Qt6core5compat)
+BuildRequires: pkgconfig(Qt6Core5Compat)
 BuildRequires: pkgconfig(Qt6Gui)
 BuildRequires: pkgconfig(Qt6Widgets)
 BuildRequires: pkgconfig(zlib)
