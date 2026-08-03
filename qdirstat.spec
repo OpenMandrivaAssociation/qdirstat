@@ -1,3 +1,4 @@
+%undefine _debugsource_packages
 Summary:	Qt-based directory statistics
 Name:		qdirstat
 Version:	2.0
