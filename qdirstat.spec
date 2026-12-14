@@ -1,7 +1,7 @@
 %undefine _debugsource_packages
 Summary:	Qt-based directory statistics
 Name:		qdirstat
-Version:	2.0
+Version:	2.0.1
 Release:	1
 License:	GPLv2
 URL:		https://github.com/shundhammer/qdirstat
